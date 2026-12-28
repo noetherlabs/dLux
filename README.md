@@ -1,3 +1,9 @@
+## Noether Labs · Mirror sensitivity
+
+[Run the example](examples/noether/README.md) to check how [Noether Twin](https://github.com/noetherlabs/noether-twin) uses dLux to predict the change in a telescope image when one actuator moves. This branch keeps the [dLux v0.15.1](https://github.com/LouisDesdoigts/dLux/tree/v0.15.1) library unchanged.
+
+---
+
 ![dLux logo](https://raw.githubusercontent.com/LouisDesdoigts/dLux/main/docs/assets/logo.jpg)
 
 # ∂Lux
